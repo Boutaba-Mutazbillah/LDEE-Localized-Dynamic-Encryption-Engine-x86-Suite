@@ -12,7 +12,7 @@ the project uses two programs (`assistant.exe` and `engine.exe`) to modify files
 
 ## build and usage
 
-assemble and link the binaries with `nasm` and `ld` (linking against `kernel32` and `user32`):
+assemble and link the programs with `nasm` and `ld` (linking against `kernel32` and `user32`):
 
 ```bash
 nasm -f win32 engine.asm -o engine.obj
